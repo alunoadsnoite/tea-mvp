@@ -1,5 +1,10 @@
 # Publicação no F-Droid
 
+## Situação atual verificada em 15/11/2026
+
+O catálogo oficial já oferece a versão **1.0.13**, códigos 131–134, publicada em 04/11/2026. A candidata e a etapa de publicação descritas nas notas abaixo foram concluídas; mantenha o registro histórico, mas use este estado como referência atual. O reteste documentado no Motorola Edge 70 Fusion cobre os fluxos descritos, com as limitações de TalkBack e respiração em caixa já registradas.
+
+
 ## Estado verificado em 29/10/2026
 
 A MR [!50479](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/50479) está **merged**, com versão 1.0.12. Consulta direta à API GitLab confirmou pipeline [2991084844](https://gitlab.com/alunoadsnoite/fdroiddata/-/pipelines/2991084844) aprovado. A receita integrada fixa `9348b1bce2b489043874222f9422d9a56d4df8c5`, códigos 121/122/123/124 e atualização por tags. A cópia `com.teamvp.app.yml` foi sincronizada com essa receita.
