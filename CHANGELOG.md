@@ -1,5 +1,9 @@
 # Histórico de versões
 
+#### v1.0.22
+
+- Rotinas: "+ Nova rotina" e "Editar" voltam a abrir o formulário. Antes, a tela apenas recarregava a lista.
+
 #### v1.0.19
 
 - Francês na interface, no conteúdo padrão e no widget Android.
