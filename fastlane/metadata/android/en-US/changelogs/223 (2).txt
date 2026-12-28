@@ -1,0 +1,1 @@
+Routines: "+ New routine" and "Edit" open the form again. Before, the screen just reloaded the list.
