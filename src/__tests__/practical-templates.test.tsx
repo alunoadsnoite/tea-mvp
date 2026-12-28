@@ -2,7 +2,7 @@ import React from "react";
 import { Pressable, Text, TextInput } from "react-native";
 import renderer, { act } from "react-test-renderer";
 import RoutineEditor from "@/app/routines/new";
-import Routines from "@/app/routines";
+import Routines from "@/app/routines/index";
 import { EmergencyFab } from "@/components/EmergencyFab";
 import { PRO_ROUTINE_TEMPLATES, EVENT_TEMPLATES } from "@/lib/practicalTemplates";
 import { useRoutineStore } from "@/stores/routineStore";
