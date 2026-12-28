@@ -1,6 +1,6 @@
 import React from "react";
 import { Alert } from "react-native";
-import RoutinesListScreen from "@/app/routines";
+import RoutinesListScreen from "@/app/routines/index";
 import { CrisisCardModal } from "@/components/CrisisCardModal";
 import { useRoutineStore } from "@/stores/routineStore";
 import { useCrisisStore } from "@/stores/crisisStore";

@@ -4,7 +4,7 @@ import { ScrollView, Pressable } from "react-native";
 import { CrisisCardModal } from "../components/CrisisCardModal";
 import { useCrisisStore } from "../stores/crisisStore";
 import { useRoutineStore } from "../stores/routineStore";
-import RoutinesListScreen from "../app/routines";
+import RoutinesListScreen from "../app/routines/index";
 
 const mockPush = jest.fn();
 jest.mock("expo-router", () => ({
