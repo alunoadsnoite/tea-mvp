@@ -1,0 +1,1 @@
+Rotinas: "+ Nova rotina" e "Editar" voltam a abrir o formulário. Antes, a tela apenas recarregava a lista.
